@@ -1,0 +1,6 @@
+ 1   npx create-react-app my-app
+  2  npm create vite@latest my-react-app -- --template react
+   3 cd my-app
+    4npm install
+    # or
+    yarn install
